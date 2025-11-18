@@ -1,0 +1,60 @@
+.simulator-page {
+  padding: 2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.calc-card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 0.8rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  text-align: left;
+}
+
+.calc-card h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.row {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  margin-bottom: 0.6rem;
+}
+
+.row label {
+  min-width: 120px;
+  font-size: 0.95rem;
+}
+
+.row input {
+  flex: 1;
+  padding: 0.45rem 0.6rem;
+  border-radius: 0.4rem;
+  border: 1px solid #ddd;
+}
+
+button {
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+  border: none;
+  background: linear-gradient(90deg,#6e8efb,#a777e3);
+  color: #fff;
+  cursor: pointer;
+}
+
+.result {
+  margin-top: 0.6rem;
+  background: #f3f9f7;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  color: #0b6b44;
+}
+
+.error { color: #b00020; margin-top: 0.6rem; }
